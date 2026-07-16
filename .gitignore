@@ -1,0 +1,33 @@
+# IDE配置文件
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+
+# 后端Java过滤
+backend/target/
+backend/.mvn/
+backend/logs/
+backend/*.log
+backend/application-local.yml
+
+# 前端Vue过滤
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+frontend/npm-debug.log
+
+# Python算法过滤
+python/venv/
+python/__pycache__/
+python/*.pyc
+python/log/
+
+# 压缩包、本地密钥、环境文件
+*.zip
+*.rar
+*.7z
+.env
+*.pem
